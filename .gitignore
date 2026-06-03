@@ -1,0 +1,13 @@
+# Agda build artefacts
+*.agdai
+MAlonzo/
+_build/
+
+# GHC object files left by agda --compile
+*.hi
+*.o
+
+# direnv / nix
+.direnv/
+result
+result-*
