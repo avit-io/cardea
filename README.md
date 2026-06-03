@@ -155,17 +155,20 @@ cardea/
 
 ## Roadmap
 
-- [ ] **Green build.** `Cardea.agda` e `Example.agda` typecheckano su
-      Agda 2.7 + stdlib 2.1.1.
-- [ ] **Uguaglianza derivata.** `deriveEnumEq` compila, e
+- [x] **Green build.** `Cardea.agda` e `Example.agda` typecheckano su
+      Agda 2.7.0.1 + stdlib 2.1.1.
+- [x] **Uguaglianza derivata.** `deriveEnumEq` compila, e
       `ExampleDeriveByHand.agda` typecheckа senza casi scritti a mano.
-- [ ] **Facet come rappresentanti** (solo quando servirà): `norm` +
-      `_≋?_` derivato da `_⊆?_` nei due versi. Niente setoidi.
 - [ ] **Livello microservice.** Un servizio dichiara l'environment che
       richiede; la dichiarazione è ben formata sse la configurazione
       richiesta computa a `complete`.
-- [ ] **Più avanti** (non iniziare senza richiesta): merge di
-      environment via `_⊔_`, filtrazione temporale (K₀ ↪ K₁ ↪ …),
+- [ ] **Facet come rappresentanti** (solo quando servirà davvero):
+      `norm : List V → List V` e una `_≋?_` decidibile derivata da
+      `_⊆?_` nei due versi. Niente setoidi, niente quoziente. Si fa
+      quando `_⊔_` richiederà dedup canonica delle facet.
+- [ ] **Più avanti** (non iniziare senza richiesta): merge non banale
+      di environment via `_⊔_`, filtrazione temporale K₀ ↪ K₁ ↪ … con
+      la seconda monotonia `E ⊑ F → status E s ⊑ status F s`,
       emitter Terraform/Key-Vault dalla lista delle facet.
 
 ---
